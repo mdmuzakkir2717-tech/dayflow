@@ -58,7 +58,7 @@ No separate Python installation is required when using the packaged Windows inst
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dayflow.git
+git clone https://github.com/mdmuzakkir2717-tech/dayflow.git
 cd dayflow
 ```
 
@@ -108,7 +108,7 @@ DayFlow is under active development. Features and the interface may evolve with 
 
 ## License
 
-See the repository's license information for usage and distribution terms. A license will be added before public distribution.
+See the repository's license information for usage and distribution terms. A license will be added before public distribution.", 'See the [LICENSE](LICENSE) file for usage and distribution terms.
 
 ---
 
